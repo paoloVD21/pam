@@ -139,7 +139,7 @@ document.body.style.cursor = "none";
 
 // Crear img para el cursor
 const cursorFlowerImg = document.createElement("img");
-cursorFlowerImg.src = "img/floramarilla.png"; // tu ruta relativa
+cursorFlowerImg.src = "floramarilla.png"; // tu ruta relativa
 cursorFlowerImg.style.position = "fixed"; // <-- CAMBIO
 cursorFlowerImg.style.width = "50px";
 cursorFlowerImg.style.height = "50px";
@@ -161,7 +161,7 @@ document.addEventListener("mousemove", (e) => {
 
 const playSongBtn = document.getElementById("playSongBtn");
 const lyricsDiv = document.getElementById("lyrics");
-const song = new Audio("audio/flores-amarillas.mp3"); // tu mp3
+const song = new Audio("flores-amarillas.mp3"); // tu mp3
 
 // Letras sincronizadas con oraciones y emoticonos
 const lyricsTimed = [
